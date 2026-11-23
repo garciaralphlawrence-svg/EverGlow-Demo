@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https:">
+<title>EverGlow Aesthetics · Kamuning, Quezon City · Premium results, without the premium price</title>
+<meta name="description" content="EverGlow Aesthetics PH: facials, Pico Glow whitening, laser hair removal, Botox, gluta drips, microneedling, HIFU and body contouring. 2nd Floor, 61 Kamuning Road, Quezon City. 0956 432 2888.">
+<link rel="icon" href="assets/img/mark.png" type="image/png">
+<meta name="theme-color" content="#3a2a20">
+<meta property="og:title" content="EverGlow Aesthetics · Kamuning, Quezon City">
+<meta property="og:description" content="Premium results, without the premium price. Luxury-level treatments, delivered with care.">
+<meta property="og:image" content="assets/img/pico.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="EverGlow Aesthetics home">
+    <img src="assets/img/mark.png" alt="" width="30" height="41">
+    <span><b>EVERGLOW</b><small>AESTHETICS</small></span>
+  </a>
+  <nav class="links" id="links">
+    <a href="#rituals">Rituals</a>
+    <a href="#finder">Glow Finder</a>
+    <a href="#menu">Menu &amp; Prices</a>
+    <a href="#inside">Inside</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+    <button class="linkbtn" data-chat>Ask EverGlow</button>
+  </nav>
+  <button class="btn btn-dark nav-cta" data-book>Book a visit</button>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-mark" src="assets/img/mark.png" alt="" aria-hidden="true">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker reveal">Facial <i>✦</i> Laser <i>✦</i> Contouring <i>✦</i> Skin</p>
+      <h1 class="reveal">Premium results,<br><em>without the premium price.</em></h1>
+      <p class="lede reveal">Luxury-level treatments, delivered with care — in a calm, arch-lined clinic on the 2nd floor of 61 Kamuning Road, Quezon City.</p>
+      <div class="hero-cta reveal">
+        <button class="btn btn-dark" data-book>Book a visit</button>
+        <a class="btn btn-line" href="#menu">See the full menu</a>
+      </div>
+      <ul class="hero-facts reveal">
+        <li><b>100%</b><span>recommend<br>on Facebook</span></li>
+        <li><b>5.4K</b><span>followers<br>&amp; growing</span></li>
+        <li><b>₱495</b><span>facials<br>start at</span></li>
+      </ul>
+    </div>
+    <div class="hero-art reveal">
+      <div class="arch-frame">
+        <div class="arch"><img src="assets/img/pico.webp" alt="Glowing skin after an EverGlow treatment" width="565" height="660"></div>
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circ" textLength="486" lengthAdjust="spacing">EVERGLOW AESTHETICS ✦ KAMUNING, QUEZON CITY ✦ </textPath></text>
+        </svg>
+        <div class="chip c1"><small>Basic Facial</small><b>₱495</b></div>
+        <div class="chip c2"><small>Korean Glass Skin Facial</small><b>₱1,495</b></div>
+        <div class="chip c3"><span class="stars">★★★★★</span><small>“My go-to aesthetics clinic!”</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+<!-- RITUALS -->
+<section class="section" id="rituals">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Signature rituals</p>
+      <h2>Your glow, <em>thoughtfully planned</em></h2>
+      <p class="sub">Every visit starts with an assessment, so each treatment has a reason — and the right timing.</p>
+    </div>
+    <div class="rituals" id="ritualCards"></div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="section finder-sec" id="finder">
+  <div class="wrap finder">
+    <div class="finder-intro">
+      <p class="eyebrow light">Glow Finder</p>
+      <h2>Start with your <em>main concern</em></h2>
+      <p>Tap what you'd like to work on. We'll show the EverGlow treatments made for it — your aesthetician confirms the best plan during your assessment.</p>
+      <div class="concerns" id="concerns" role="group" aria-label="Skin and body concerns"></div>
+    </div>
+    <div class="finder-out" id="finderOut" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">The EverGlow menu</p>
+      <h2>Menu <em>&amp; prices</em></h2>
+      <p class="sub">From EverGlow's updated service menu. Many treatments come in money-saving packages — look for the <span class="pk">4 + 1</span> and <span class="pk">8 + 2</span> tags.</p>
+    </div>
+    <div class="menu-tools">
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search a treatment or area — e.g. underarms, hydra, jaw" aria-label="Search the menu"></label>
+    </div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="menu-list" id="menuList"></div>
+    <p class="fine">Prices are per session in Philippine pesos, as posted by EverGlow Aesthetics PH. Final treatment plan, dosage and session count are set after your assessment.</p>
+  </div>
+</section>
+
+<!-- BOTOX -->
+<section class="section botox">
+  <div class="wrap botox-grid">
+    <div class="arch tall reveal"><img src="assets/img/botox.webp" alt="Botox being administered" loading="lazy" width="470" height="540"></div>
+    <div>
+      <p class="eyebrow">Botox · Jawtox · Sweatox</p>
+      <h2>Your dosage should be <em>personalized</em></h2>
+      <p class="sub left">More units isn't always better. At EverGlow, a licensed medical doctor assesses your face, muscle strength and goals before recommending a dose — so results look natural, never overdone.</p>
+      <ul class="dose">
+        <li><span>Botox</span><b>from ₱4,995</b><small>first 100 units · ₱95 per additional unit</small></li>
+        <li><span>Jawtox</span><b>from ₱4,995</b><small>first 100 units · ₱95 per additional unit</small></li>
+        <li><span>Sweatox</span><b>from ₱6,995</b><small>first 200 units</small></li>
+      </ul>
+      <ol class="steps">
+        <li><b>Assess</b> treatment area, muscle strength, facial anatomy and your desired result</li>
+        <li><b>Plan</b> an individualized dose — not one standard number of units</li>
+        <li><b>Place</b> with care: technique matters as much as the number of units</li>
+      </ol>
+      <button class="btn btn-dark" data-book="Botox">Book a Botox assessment</button>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section class="section inside" id="inside">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow light">Inside EverGlow</p>
+      <h2>Serene, inviting, <em>made to unwind</em></h2>
+      <p class="sub">Warm wood, soft arches and a quiet drip lounge — a space clients keep calling “calming.”</p>
+    </div>
+    <div class="inside-grid">
+      <figure class="reveal"><div class="arch"><img src="assets/img/in1.webp" alt="EverGlow reception with the gold EverGlow sign" loading="lazy" width="837" height="773"></div><figcaption>The welcome</figcaption></figure>
+      <figure class="reveal"><div class="arch"><img src="assets/img/in2.webp" alt="EverGlow IV drip lounge" loading="lazy" width="853" height="776"></div><figcaption>The drip lounge</figcaption></figure>
+      <figure class="reveal"><div class="arch"><img src="assets/img/in3.webp" alt="Arched treatment rooms at EverGlow" loading="lazy" width="810" height="776"></div><figcaption>The arches</figcaption></figure>
+    </div>
+    <blockquote class="pull reveal">“Ang babait and professional ng mga staff. Well-maintained at nakaka-relax din sa loob ng clinic. High-quality ang mga machines, kaya confident ako sa mga treatments.”<cite>— Ms. L.C., Radiant Reviews</cite></blockquote>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Radiant reviews</p>
+      <h2>Loved by <em>our clients</em></h2>
+      <p class="sub">100% recommend on Facebook · 18 reviews</p>
+    </div>
+    <div class="reviews" id="reviewTrack"></div>
+    <div class="rv-nav"><button class="circle" id="rvPrev" aria-label="Previous reviews">‹</button><button class="circle" id="rvNext" aria-label="Next reviews">›</button></div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="section visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Visit us</p>
+      <h2>2nd Floor, <em>61 Kamuning Road</em></h2>
+      <p class="sub left">Barangay Kamuning, Quezon City 1103 — right along Kamuning Road.</p>
+      <dl class="info">
+        <div><dt>Hours</dt><dd>11:00 AM – 8:00 PM<small>Holiday schedules are posted on Facebook — message before visiting.</small></dd></div>
+        <div><dt>Call / text</dt><dd><a href="tel:+639564322888">0956 432 2888</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:everglowaestheticsph@gmail.com">everglowaestheticsph@gmail.com</a></dd></div>
+        <div><dt>Message</dt><dd><a href="https://m.me/everglowaestheticsph" target="_blank" rel="noopener">Messenger</a> · <a href="https://www.instagram.com/everglowaestheticsph/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/everglowaestheticsph" target="_blank" rel="noopener">Facebook</a></dd></div>
+      </dl>
+      <div class="hero-cta"><button class="btn btn-dark" data-book>Book a visit</button><a class="btn btn-line" href="https://maps.google.com/?q=61+Kamuning+Road,+Kamuning,+Quezon+City" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <div class="map"><iframe title="Map to EverGlow Aesthetics, 61 Kamuning Road, Quezon City" src="https://maps.google.com/maps?q=61%20Kamuning%20Road%2C%20Kamuning%2C%20Quezon%20City&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <img src="assets/img/mark-light.png" alt="" aria-hidden="true" width="60" height="81">
+    <p class="script">Want to glow?</p>
+    <h2>Send us a message on Facebook or Instagram,<br>or call us at 0956 432 2888.</h2>
+    <button class="btn btn-gold" data-book>Plan my visit</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="brand light"><img src="assets/img/mark-light.png" alt="" width="30" height="41"><span><b>EVERGLOW</b><small>AESTHETICS</small></span></div>
+    <span>Prices and services as posted on the EverGlow Aesthetics PH Facebook page. Please confirm availability when you book. · Concept website prepared for EverGlow Aesthetics' review</span>
+    <span>Design &amp; build by Likha Studio</span>
+  </div>
+</footer>
+
+<!-- PLAN TRAY -->
+<div class="tray" id="tray" hidden>
+  <button class="tray-head" id="trayToggle" aria-expanded="false"><span>My glow plan · <b id="trayCount">0</b></span><b id="trayTotal">₱0</b></button>
+  <div class="tray-body" id="trayBody"></div>
+</div>
+
+<!-- BOOKING -->
+<div class="modal" id="book" role="dialog" aria-modal="true" aria-labelledby="bookTitle" hidden>
+  <div class="sheet">
+    <button class="x" data-close aria-label="Close">×</button>
+    <p class="eyebrow">Book a visit</p>
+    <h3 id="bookTitle">Plan your EverGlow visit</h3>
+    <ol class="dots" id="dots"><li class="on">Treatment</li><li>Date</li><li>Details</li><li>Send</li></ol>
+    <div class="step" data-step="0">
+      <label class="fld">What would you like?<select id="bkSvc"></select></label>
+      <label class="fld">Anything we should know? <span class="opt">(optional)</span><textarea id="bkNote" rows="3" placeholder="e.g. first time, concern on dark spots, preferred aesthetician"></textarea></label>
+    </div>
+    <div class="step" data-step="1" hidden>
+      <div class="cal" id="cal"></div>
+      <p class="mini">Preferred time</p>
+      <div class="slots" id="slots"></div>
+      <p class="mini muted">EverGlow confirms the final schedule by message.</p>
+    </div>
+    <div class="step" data-step="2" hidden>
+      <label class="fld">Your name<input id="bkName" autocomplete="name" maxlength="60"></label>
+      <label class="fld">Mobile number<input id="bkPhone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="09xx xxx xxxx"></label>
+    </div>
+    <div class="step" data-step="3" hidden>
+      <p class="mini">Your request is ready. Send it the way you like:</p>
+      <pre class="msg" id="bkMsg"></pre>
+      <div class="send">
+        <button class="btn btn-dark" id="sendMsgr">Copy &amp; open Messenger</button>
+        <a class="btn btn-line" id="sendSms" href="#">Text 0956 432 2888</a>
+        <a class="btn btn-line" id="sendMail" href="#">Email</a>
+        <button class="btn btn-line" id="sendIcs">Add to my calendar</button>
+      </div>
+      <p class="mini muted" id="copied" aria-live="polite"></p>
+    </div>
+    <div class="bk-nav"><button class="btn btn-line" id="bkBack">Back</button><button class="btn btn-dark" id="bkNext">Next</button></div>
+  </div>
+</div>
+
+<!-- CHAT -->
+<button class="chat-fab" data-chat aria-label="Ask EverGlow"><img src="assets/img/mark-light.png" alt="" width="18" height="24"><span>Ask EverGlow</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Ask EverGlow" hidden>
+  <div class="chat-head"><img src="assets/img/mark-light.png" alt="" width="20" height="27"><div><b>Ask EverGlow</b><small>Prices, hours, treatments</small></div><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chat-quick" id="chatQuick"></div>
+  <form class="chat-form" id="chatForm"><input id="chatIn" placeholder="Type a question…" aria-label="Your question" maxlength="200" autocomplete="off"><button class="btn btn-dark" aria-label="Send">➤</button></form>
+</div>
+
+<script src="script.js?v=1"></script>
+</body>
+</html>
