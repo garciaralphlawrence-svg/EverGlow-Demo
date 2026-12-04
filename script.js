@@ -372,6 +372,7 @@
     [/price|how much|magkano|cost|rate|menu/, () => `Facials start at <b>₱495</b>, Pico Glow at ₱295, laser hair removal at ₱495, gluta drips at ₱995 and Botox from ₱4,995. <a href="#menu" data-close-chat>See the full menu</a>.`],
     [/doctor|derma|safe|licensed|nurse/, () => `Botox, Jawtox and Sweatox are assessed and administered by a licensed medical doctor. Every treatment plan starts with an assessment of your skin and goals.`],
     [/pain|masakit|hurt|downtime/, () => `Clients describe procedures like warts removal as "quick and virtually painless", and our team asks for the level of pain you can tolerate. Downtime depends on the treatment — we'll explain during your assessment.`],
+    [/servic|serbisyo|offer|treatment|procedure|anong? meron|what do you do|specializ/, () => `Here's what we offer at EverGlow:<br>${MENU.filter(c => !['gluta-add', 'products'].includes(c.id)).map(c => c.id === 'addons' ? 'Skin Tag, Milia &amp; Warts Removal' : esc(c.name)).join(' · ')}<br><br>Ask me about any of them for prices, or <a href="#menu" data-close-chat>see the full menu</a>.` + BOOK],
     [/hi|hello|good|kumusta|hey/, () => `Hi! 😊 Ask me about prices, treatments, hours or how to book.`]
   ];
   const QUICK = ['Prices', 'Hours', 'Location', 'Botox', 'Glass skin facial', 'Packages', 'Book'];
